@@ -1,0 +1,21 @@
+# Dependencies & build
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Local secrets & handoff (NEVER commit)
+.env
+.env.local
+.env.*.local
+.wallets/
+HANDOFF.md
+*.pem
+*.key
+*secret*
+
+# Temporary QA / media scratch
+test-results/
+playwright-report/
+.tmp/
+*.log

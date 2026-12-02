@@ -1,0 +1,31 @@
+{
+  "name": "twilio-voice-ai-relayops",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RelayOps — Real-Time On-Call Incident Commander & Hands-Free SRE Dispatcher powered by Twilio ConversationRelay",
+  "scripts": {
+    "dev:server": "bun --watch server/index.ts",
+    "dev:web": "vite",
+    "build": "tsc -b && vite build",
+    "start": "bun server/index.ts",
+    "test": "bun test tests/",
+    "verify:e2e": "node scripts/verify-e2e-and-record.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/ws": "^8.18.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "playwright-core": "^1.52.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
