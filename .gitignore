@@ -6,6 +6,8 @@ coverage/
 
 # Local secrets & handoff (NEVER commit)
 .env
+.env.*
+!.env.example
 .env.local
 .env.*.local
 .wallets/
